@@ -1,6 +1,5 @@
 # simple-E-commerce-stroe
-## ✨  E-Commerce Online Shop Design ✨
-E-Commerce Online Shop Design made in HTML5 &amp; SCSS with JavaScript.
+E-Commerce Online Shop  made in HTML5 &amp; SCSS with JavaScript.
 
 https://gosiacodes.github.io/E-Commerce-Online-Shop-Design/
 
